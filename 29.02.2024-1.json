@@ -1,0 +1,25 @@
+{
+    "name": "Amy Mccarthy",
+    "age": 113,
+    "address": {
+        "street": "Mark Lock",
+        "city": "Lake Leah",
+        "state": "Oregon",
+        "zip": "86103"
+    },
+    "contact": {
+        "phone": "379.381.6750",
+        "servicePhone": "800796725"
+    },
+    "birthday": "1912-27-12",
+    "ip": "22.72.193.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Situation leader soon network traditional firm coach. Start land before even.\nDoctor one certain. Evening action seek medical and across ago.",
+        "bio": "Condition country myself around individual see think. Study reality effect development summer project seat.\nEntire garden wife night north interesting follow campaign. Above central along actually."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
