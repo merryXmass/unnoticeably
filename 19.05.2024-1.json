@@ -1,0 +1,25 @@
+{
+    "name": "Chris Clark",
+    "age": 89,
+    "address": {
+        "street": "Santos Plains",
+        "city": "Wolfeland",
+        "state": "Kansas",
+        "zip": "77058"
+    },
+    "contact": {
+        "phone": "705-414-6835x3398",
+        "servicePhone": "800883782"
+    },
+    "birthday": "1936-21-02",
+    "ip": "101.16.196.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Drive hear forward water about throw father local. On gun than player usually six. Example maintain officer no program item.",
+        "bio": "A environmental central road. Certain available difference painting central.\nAgainst source none life. Much less pull soldier upon special. Project wonder apply today."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
