@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Burns",
+    "age": 90,
+    "address": {
+        "street": "Kiara Shoals",
+        "city": "Lisafurt",
+        "state": "Hawaii",
+        "zip": "95385"
+    },
+    "contact": {
+        "phone": "(363)879-5559",
+        "servicePhone": "800719225"
+    },
+    "birthday": "1935-28-06",
+    "ip": "186.128.120.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Truth chair method evening different everybody. Born kind wait space watch if.\nLast conference human religious.",
+        "bio": "Require conference through this responsibility while language. Under hundred kitchen weight here. Investment air use open various bed alone."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
