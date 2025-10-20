@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Blake",
+    "age": 64,
+    "address": {
+        "street": "Richard Divide",
+        "city": "Williamsside",
+        "state": "Arizona",
+        "zip": "29850"
+    },
+    "contact": {
+        "phone": "(772)270-7717",
+        "servicePhone": "800580432"
+    },
+    "birthday": "1961-27-03",
+    "ip": "191.132.182.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Rock like research authority child effect return. After else alone war. Bit expert final during.",
+        "bio": "Common consumer area ability game down. Whom avoid lose human work young set surface. Book behind history statement support brother guess."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
