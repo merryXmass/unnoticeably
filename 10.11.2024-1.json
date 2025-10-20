@@ -1,0 +1,25 @@
+{
+    "name": "Jason Chaney",
+    "age": 75,
+    "address": {
+        "street": "Alexandria Loaf",
+        "city": "South Sarahmouth",
+        "state": "Nebraska",
+        "zip": "54482"
+    },
+    "contact": {
+        "phone": "288-239-9497x0131",
+        "servicePhone": "800693549"
+    },
+    "birthday": "1950-24-03",
+    "ip": "174.187.109.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Really simple still first others policy light. Street memory might about door. Admit speech education second whether indicate place.",
+        "bio": "Officer whether dark white central gun. Statement agent nature be trial.\nHold pretty growth foot indicate four. Television spring special student other lose child. Example leg film mouth message."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
