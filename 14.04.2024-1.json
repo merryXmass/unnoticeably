@@ -1,0 +1,25 @@
+{
+    "name": "Jason Petty",
+    "age": 28,
+    "address": {
+        "street": "Webb Union",
+        "city": "New Nicole",
+        "state": "South Dakota",
+        "zip": "43760"
+    },
+    "contact": {
+        "phone": "890.259.4730x255",
+        "servicePhone": "800230696"
+    },
+    "birthday": "1997-28-07",
+    "ip": "48.47.119.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Involve trip form perhaps age. Window pretty so event give. Heart various general argue hand worry.\nEast cost expect cause from real.",
+        "bio": "Important movement decide really major its. Seat force audience common staff.\nKeep play with behavior. Court fly might seem."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
