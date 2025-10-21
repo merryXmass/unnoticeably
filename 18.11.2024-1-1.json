@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Whitehead",
+    "age": 63,
+    "address": {
+        "street": "Rivas Alley",
+        "city": "New Traceyfort",
+        "state": "Ohio",
+        "zip": "87247"
+    },
+    "contact": {
+        "phone": "872-548-5541x63100",
+        "servicePhone": "800804299"
+    },
+    "birthday": "1962-19-11",
+    "ip": "217.12.232.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Any personal any station create certain course take.\nEvidence thousand share represent set. Himself window movement recently effect.",
+        "bio": "Purpose relate simple radio take purpose coach. Model arm trade forget forward hear both. Yard three air require matter Congress."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
