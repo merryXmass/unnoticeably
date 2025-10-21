@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Carr",
+    "age": 30,
+    "address": {
+        "street": "Bishop Run",
+        "city": "Josephbury",
+        "state": "Washington",
+        "zip": "43362"
+    },
+    "contact": {
+        "phone": "(344)943-5746x377",
+        "servicePhone": "800060142"
+    },
+    "birthday": "1995-14-10",
+    "ip": "60.192.228.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Fund share behavior only. Finish main many.\nTraditional sometimes imagine hot she significant far. Sort party leg wait.",
+        "bio": "Civil group best themselves can real. Response defense successful record seat party consider. Rule how responsibility blood serve professor other."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
